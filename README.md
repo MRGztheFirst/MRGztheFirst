@@ -1,88 +1,43 @@
-<div align="center">
+<a href="https://mrgz.arthuroliveira.workers.dev"><img src="assets/banner.png" width="100%" alt="Arthur Oliveira, full-stack developer. See my portfolio."></a>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=200&section=header&text=MRGz&fontSize=70&fontAlignY=35&animation=fadeIn&fontColor=ffffff&desc=Software%20Developer&descAlignY=60&descSize=20" />
+I'm a full-stack developer at Hábil Software in Pato Branco, Brazil. I joined in August 2024 writing SQL and reports. Today I work on an ERP and a restaurant point of sale, from the database to the interface.
 
-<br>
-
-# Hey, I'm Arthur Oliveira 👋
-
-### Software Developer • Full-Stack • Mobile • Game Development
-
-<br>
-
-<img src="https://komarev.com/ghpvc/?username=MRGztheFirst&style=for-the-badge&color=blueviolet&label=PROFILE+VIEWS" />
-
-</div>
-
----
-
-## About Me
+## Projects
 
 <table>
 <tr>
-<td width="55%">
+<td width="50%" valign="top">
 
-### Hey!
+<a href="https://www.digimondb.com/"><img src="assets/digimon.png" width="100%" alt="Digimon Database"></a>
 
-I'm **Arthur**, a software developer who enjoys turning ideas into
-real projects and learning through practice.
+An encyclopedia with more than 1,400 Digimon, their evolution lines and a daily guessing game.
 
-I like exploring different areas of development and experimenting
-with different technologies to find the best way to solve a problem.
+Next.js, React, TypeScript, Tailwind, Prisma
 
-<br>
+**[Open the site](https://www.digimondb.com/)** · [Code](https://github.com/MRGztheFirst/digimon-wiki)
 
 </td>
+<td width="50%" valign="top">
 
-<td width="45%">
+<a href="https://mrgzthefirst.github.io/Gatos-Corporativos/"><img src="assets/gatos.png" width="100%" alt="Gatos Corporativos"></a>
 
-### Quick Facts
+The staff directory of a company run entirely by cats, each with a random name, role and department.
 
-**Developer**  
-**Project Builder**  
-**Web Development**  
-**Mobile Development**  
-**Backend Development**  
-**Game Development**
+Angular, TypeScript, SCSS
+
+**[Meet the team](https://mrgzthefirst.github.io/Gatos-Corporativos/)** · [Code](https://github.com/MRGztheFirst/Gatos-Corporativos)
 
 </td>
 </tr>
 </table>
 
----
+## What I work with
 
-## Technologies
+**Front-end:** Angular, React, Next.js, TypeScript, SCSS, Tailwind CSS<br>
+**Back-end:** Java, Spring, Go, Node.js<br>
+**Data:** PostgreSQL, Firebird, SQLite, JasperReports<br>
+**Mobile and games:** Flutter, Dart, Godot
 
-<div align="center">
+## Contact
 
-### Languages
-
-<img src="https://skillicons.dev/icons?i=python,java,js,ts,dart,godot" />
-
-<br><br>
-
-### Frameworks & Styling
-
-<img src="https://skillicons.dev/icons?i=angular,flutter,scss" />
-
-<br><br>
-
-### Tools
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode" />
-
-</div>
-
----
-
-## Currently Exploring
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/Angular-8A2BE2?style=for-the-badge&logo=angular&logoColor=white" />
-<img src="https://img.shields.io/badge/Flutter-8A2BE2?style=for-the-badge&logo=flutter&logoColor=white" />
-<img src="https://img.shields.io/badge/Python-8A2BE2?style=for-the-badge&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/Java-8A2BE2?style=for-the-badge&logo=openjdk&logoColor=white" />
-<img src="https://img.shields.io/badge/SQL-8A2BE2?style=for-the-badge&logo=postgresql&logoColor=white" />
-
-</div>
+[Portfolio](https://mrgz.arthuroliveira.workers.dev) · [LinkedIn](https://www.linkedin.com/in/arthur-oliveira-3604303a5) · [E-mail](mailto:severoarthur881@gmail.com)
