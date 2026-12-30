@@ -29,6 +29,19 @@ Angular, TypeScript, SCSS
 
 </td>
 </tr>
+<tr>
+<td colspan="2" valign="top">
+
+<a href="https://mrgzthefirst.github.io/zum-soda/"><img src="assets/zum.png" width="100%" alt="ZUM! Soda"></a>
+
+The website of a soda brand that doesn't exist. The can is in 3D and changes flavor as you scroll, and you can mix two fruits to create your own.
+
+TypeScript, Three.js, GSAP, Vite
+
+**[Try a flavor](https://mrgzthefirst.github.io/zum-soda/)** · [Code](https://github.com/MRGztheFirst/zum-soda)
+
+</td>
+</tr>
 </table>
 
 ## What I work with
